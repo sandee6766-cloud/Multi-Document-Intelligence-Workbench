@@ -1,0 +1,22 @@
+{
+  "name": "multi-document-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-Document Intelligence Workbench — upload documents, analyse them together, get traceable structured findings.",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"npm:dev -w server\" \"npm:dev -w client\"",
+    "build": "npm run build -w server && npm run build -w client",
+    "start": "npm run start -w server",
+    "test": "npm test -w server",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w client",
+    "db:migrate": "npm run db:migrate -w server",
+    "cleanup:uploads": "npm run cleanup:uploads -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.5"
+  }
+}

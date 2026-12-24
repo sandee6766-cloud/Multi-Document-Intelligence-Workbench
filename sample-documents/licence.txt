@@ -1,0 +1,9 @@
+TRADE LICENCE CERTIFICATE (SYNTHETIC TEST DATA)
+Issuing authority: Fictional Municipal Licensing Office
+
+Company: Northstar Component Private Limited
+Address: 12 Lakeview Road, Indore
+Licence number: LIC-2049
+Issue date: 2024-04-01
+Expiry date: 2027-03-31
+Licence category: Light manufacturing

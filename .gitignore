@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.local
+server/uploads/*
+!server/uploads/.gitkeep
+server/data/*
+!server/data/.gitkeep
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.DS_Store
+coverage/
+*.log
+*.tsbuildinfo
+.vscode/

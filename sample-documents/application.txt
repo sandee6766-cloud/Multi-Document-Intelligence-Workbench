@@ -1,0 +1,12 @@
+SUPPLIER ONBOARDING APPLICATION (SYNTHETIC TEST DATA)
+Reference: APP-2025-0193
+Date submitted: 2025-11-04
+
+Company: Northstar Components Pvt. Ltd.
+Address: 12 Lake View Road, Indore
+Contact person: Priya Raman (fictional)
+Annual revenue: INR 5,000,000
+Licence number: LIC-2048
+Number of employees: 42
+
+Declaration: The applicant confirms the information above is accurate.
